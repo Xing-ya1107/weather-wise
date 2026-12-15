@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Wise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="logo" href="#">☀ Weather Wise</a>
+      <div class="language-area">
+        <label for="languageSearch" data-i18n="language">Language</label>
+        <input id="languageSearch" type="search"
+          data-i18n-placeholder="searchLanguage"
+          placeholder="Search languages...">
+        <select id="languageSelect" aria-label="Choose language">
+          <option value="en">English</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="tagline" data-i18n="tagline">YOUR SMART WEATHER COMPANION</p>
+          <h1 data-i18n="heading">Plan your day with the weather.</h1>
+          <p class="intro" data-i18n="introText">Check the forecast, prepare what you need, and find a better time to head home.</p>
+        </div>
+        <div class="hero-decoration">🌤️</div>
+      </section>
+
+      <section class="location-card">
+        <div>
+          <p class="section-label" data-i18n="yourLocation">YOUR LOCATION</p>
+          <p id="locationName">—</p>
+        </div>
+        <button id="detectButton" class="secondary-button" type="button">
+          📍 <span data-i18n="detect">Detect location</span>
+        </button>
+        <div class="search-area">
+          <input id="cityInput" type="text"
+            data-i18n-placeholder="cityPlaceholder"
+            placeholder="Enter a city...">
+          <button id="searchButton" type="button" data-i18n="search">Search</button>
+        </div>
+      </section>
+
+      <p id="statusMessage" class="status-message" aria-live="polite"></p>
+
+      <section class="weather-section">
+        <p class="section-label" data-i18n="currentConditions">CURRENT CONDITIONS</p>
+        <div class="weather-card">
+          <div class="weather-main">
+            <div>
+              <p class="small-heading" data-i18n="weatherNow">Weather now</p>
+              <h2 id="weatherDescription">—</h2>
+              <p id="weatherUpdated" class="muted"></p>
+            </div>
+            <div class="temperature">
+              <span id="weatherIcon">🌤️</span>
+              <strong id="temperature">--°</strong>
+            </div>
+          </div>
+          <p class="feels-like">
+            <span data-i18n="feelsLike">Feels like</span>:
+            <span id="feelsLike">--°</span>
+          </p>
+          <div class="weather-details">
+            <div class="detail-box">
+              <span>💧</span>
+              <p data-i18n="humidity">Humidity</p>
+              <strong id="humidity">--%</strong>
+            </div>
+            <div class="detail-box">
+              <span>🌧️</span>
+              <p data-i18n="rainChance">Rain chance</p>
+              <strong id="rainChance">--%</strong>
+            </div>
+            <div class="detail-box">
+              <span>💨</span>
+              <p data-i18n="windSpeed">Wind speed</p>
+              <strong id="windSpeed">-- km/h</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="forecast-section">
+        <p class="section-label" data-i18n="upcoming">WHAT'S COMING</p>
+        <div class="forecast-card">
+          <h3 data-i18n="hourlyForecast">Hourly forecast</h3>
+          <div id="hourlyForecast" class="hourly-list">—</div>
+        </div>
+      </section>
+
+      <section class="planning-section">
+        <p class="section-label" data-i18n="smartPlanning">SMART PLANNING</p>
+        <div class="planning-grid">
+          <div class="planning-card">
+            <span class="planning-icon">🎒</span>
+            <h3 data-i18n="whatToBring">What should I bring?</h3>
+            <p id="bringAdvice" data-i18n="waitingAdvice">Waiting for weather data...</p>
+          </div>
+          <div class="planning-card">
+            <span class="planning-icon">🕒</span>
+            <h3 data-i18n="bestReturn">A better time to return</h3>
+            <p id="returnAdvice" data-i18n="waitingAdvice">Waiting for weather data...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p data-i18n="footerText">Make every day a little wiser.</p>
+      <p>Weather Wise © 2026</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
